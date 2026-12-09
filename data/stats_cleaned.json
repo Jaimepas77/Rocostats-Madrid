@@ -15321,5 +15321,50 @@
         "Aforo": 246
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-09T19:30:02.423611+01:00",
+    "data": [
+      {
+        "IdRecinto": 1,
+        "Recinto": "Alcobendas Principal",
+        "Ocupacion": 156,
+        "Entradas": 443,
+        "Salidas": 287,
+        "Aforo": 290
+      },
+      {
+        "IdRecinto": 2,
+        "Recinto": "Las Rozas Principal",
+        "Ocupacion": 239,
+        "Entradas": 674,
+        "Salidas": 435,
+        "Aforo": 489
+      },
+      {
+        "IdRecinto": 4,
+        "Recinto": "Legazpi Principal",
+        "Ocupacion": 169,
+        "Entradas": 420,
+        "Salidas": 251,
+        "Aforo": 495
+      },
+      {
+        "IdRecinto": 5,
+        "Recinto": "Chamberí Principal",
+        "Ocupacion": 149,
+        "Entradas": 366,
+        "Salidas": 217,
+        "Aforo": 292
+      },
+      {
+        "IdRecinto": 6,
+        "Recinto": "Guindalera Principal",
+        "Ocupacion": 53,
+        "Entradas": 178,
+        "Salidas": 125,
+        "Aforo": 246
+      }
+    ]
   }
 ]
